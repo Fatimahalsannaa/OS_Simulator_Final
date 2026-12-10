@@ -103,7 +103,28 @@ Example Input:
 Output:
 
 The program runs FIFO, Optimal, and LRU. It displays the page faults, page hits, hit ratio, miss ratio, and changes in memory frames.
+ 4. How to Run the Project
 
+1. Download the project from GitHub.
+2. Open Apache NetBeans IDE.
+3. Select **File → Open Project**.
+4. Open the `OS_Simulator` project folder.
+5. Make sure the Java Development Kit (JDK) is installed.
+6. Open `MainMenu.java`.
+7. Right-click the file and select Run File.
+ Main Menu
+
+The project includes a Main Menu that connects all the algorithms in one application.
+
+Users can select one of the following options:
+
+- FCFS and SJF Non-Preemptive: Opens the first CPU Scheduling GUI.
+- SJF Preemptive and Round Robin: Opens the second CPU Scheduling GUI.
+- Memory Allocation: Opens the First Fit, Best Fit, and Worst Fit simulator.
+- Page Replacement: Opens the FIFO, Optimal, and LRU simulator.
+- Exit: Closes the application.
+
+Each option opens its own GUI, where users can enter data, run algorithms, and view the results.
  6. Input Validation
 
 The program checks user inputs to avoid errors.
